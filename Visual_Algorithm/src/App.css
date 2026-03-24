@@ -1,0 +1,372 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap");
+
+/* ═══════════════════════════════════════════════════
+   VS CODE DESIGN SYSTEM — VisuAlgo
+   Dark mode (default) + Light mode toggle
+   ═══════════════════════════════════════════════════ */
+:root {
+  /* ── Core Surfaces ── */
+  --bg:            #1e1e1e;
+  --bg-sidebar:    #252526;
+  --bg-panel:      #2d2d30;
+  --bg-card:       #252526;
+  --bg-subtle:     #2a2a2a;
+  --bg-input:      #3c3c3c;
+  --bg-hover:      #2a2d2e;
+  --bg-selected:   #094771;
+  --bg-active:     #1e3a5f;
+  --bg-widget:     #252526;
+
+  /* ── Borders ── */
+  --border:        #3e3e42;
+  --border-mid:    #555;
+  --border-light:  #2d2d30;
+  --border-focus:  #007acc;
+
+  /* ── VS Code Brand Blue ── */
+  --vsc-blue:      #007acc;
+  --vsc-blue-dark: #005f9e;
+  --vsc-blue-bg:   #094771;
+
+  /* ── Syntax Colors ── */
+  --syn-keyword:   #c586c0;
+  --syn-fn:        #dcdcaa;
+  --syn-string:    #ce9178;
+  --syn-number:    #b5cea8;
+  --syn-comment:   #6a9955;
+  --syn-type:      #4ec9b0;
+  --syn-var:       #9cdcfe;
+  --syn-operator:  #d4d4d4;
+  --syn-property:  #9cdcfe;
+  --syn-param:     #fd9e5a;
+
+  /* ── Text ── */
+  --text:          #d4d4d4;
+  --text-muted:    #858585;
+  --text-dim:      #4d4d4d;
+  --text-bright:   #ffffff;
+  --text-link:     #4db6f7;
+
+  /* ── Accent ── */
+  --accent:        #007acc;
+  --accent-light:  rgba(0,122,204,0.15);
+  --accent-dark:   #005f9e;
+
+  /* ── Semantic colors ── */
+  --green:         #4ec9b0;
+  --green-dim:     #23443d;
+  --green-light:   rgba(78,201,176,0.15);
+
+  --orange:        #fd9e5a;
+  --orange-dim:    #3a2215;
+  --orange-light:  rgba(253,158,90,0.15);
+
+  --red:           #f44747;
+  --red-dim:       #3a1515;
+  --red-light:     rgba(244,71,71,0.15);
+
+  --yellow:        #dcdcaa;
+  --yellow-dim:    #2d2c1a;
+
+  --purple:        #c586c0;
+  --purple-dim:    #2c1f30;
+  --purple-light:  rgba(197,134,192,0.15);
+
+  --teal:          #4ec9b0;
+  --teal-dim:      #1b3830;
+  --teal-light:    rgba(78,201,176,0.15);
+
+  --blue:          #4db6f7;
+  --blue-light:    rgba(77,182,247,0.15);
+  --blue-dim:      #0d2a3d;
+
+  /* ── Editor surface (code panels) ── */
+  --editor-bg:     #1e1e2e;
+  --editor-text:   #c9cdd9;
+  --editor-dim:    #3d3d5c;
+  --editor-scroll: #3a3a5c;
+
+  /* ── Status ── */
+  --status-bg:     #007acc;
+  --status-text:   #ffffff;
+
+  /* ── Fonts ── */
+  --font-sans:  "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono:  "JetBrains Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+
+  /* ── Radii ── */
+  --radius-sm: 3px;
+  --radius:    4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* ── Shadows ── */
+  --shadow-sm:    0 1px 3px rgba(0,0,0,0.4);
+  --shadow:       0 4px 14px rgba(0,0,0,0.5);
+  --shadow-lg:    0 12px 36px rgba(0,0,0,0.6);
+  --shadow-float: 0 8px 24px rgba(0,0,0,0.7);
+}
+
+/* ═══════════════════════════════════════════════════
+   LIGHT MODE — all overrides under [data-theme="light"]
+   Dark mode variables above are NEVER changed.
+   ═══════════════════════════════════════════════════ */
+[data-theme="light"] {
+  /* ── Core Surfaces ── */
+  --bg:            #f8f8f8;
+  --bg-sidebar:    #ffffff;
+  --bg-panel:      #f0f0f0;
+  --bg-card:       #ffffff;
+  --bg-subtle:     #f5f5f5;
+  --bg-input:      #ebebeb;
+  --bg-hover:      #e8e8e8;
+  --bg-selected:   #cce5ff;
+  --bg-active:     #dbeafe;
+  --bg-widget:     #ffffff;
+
+  /* ── Borders ── */
+  --border:        #d0d0d0;
+  --border-mid:    #b0b0b0;
+  --border-light:  #e8e8e8;
+  --border-focus:  #007acc;
+
+  /* ── Text ── */
+  --text:          #1a1a1a;
+  --text-muted:    #555555;
+  --text-dim:      #888888;
+  --text-bright:   #000000;
+  --text-link:     #007acc;
+
+  /* ── Accent ── */
+  --accent:        #0066b8;
+  --accent-light:  rgba(0,102,184,0.1);
+  --accent-dark:   #004f8c;
+
+  /* ── Semantic ── */
+  --green:         #16a34a;
+  --green-dim:     #dcfce7;
+  --green-light:   rgba(22,163,74,0.12);
+
+  --orange:        #c2410c;
+  --orange-dim:    #fff7ed;
+  --orange-light:  rgba(194,65,12,0.1);
+
+  --red:           #dc2626;
+  --red-dim:       #fef2f2;
+  --red-light:     rgba(220,38,38,0.1);
+
+  --yellow:        #854d0e;
+  --yellow-dim:    #fefce8;
+
+  --purple:        #7c3aed;
+  --purple-dim:    #f5f3ff;
+  --purple-light:  rgba(124,58,237,0.1);
+
+  --teal:          #0d9488;
+  --teal-dim:      #f0fdfa;
+  --teal-light:    rgba(13,148,136,0.1);
+
+  --blue:          #2563eb;
+  --blue-light:    rgba(37,99,235,0.1);
+  --blue-dim:      #eff6ff;
+
+  /* ── Editor panels become light in light mode ── */
+  --editor-bg:     #f5f5f5;
+  --editor-text:   #1a1a1a;
+  --editor-dim:    #888888;
+  --editor-scroll: #cccccc;
+
+  /* ── Shadows lighter ── */
+  --shadow-sm:    0 1px 3px rgba(0,0,0,0.1);
+  --shadow:       0 4px 14px rgba(0,0,0,0.12);
+  --shadow-lg:    0 12px 36px rgba(0,0,0,0.15);
+  --shadow-float: 0 8px 24px rgba(0,0,0,0.18);
+}
+
+/* ── Reset ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { font-size: 13px; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background 0.2s, color 0.2s;
+}
+
+h1, h2, h3, h4, h5, h6 { margin: 0; }
+a { text-decoration: none; color: var(--text-link); }
+button { cursor: pointer; font-family: inherit; }
+input, textarea, select { font-family: inherit; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-mid); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-dim); }
+::-webkit-scrollbar-corner { background: transparent; }
+
+/* ── App Shell ── */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.main-content {
+  flex: 1;
+  padding-top: 48px;
+}
+
+/* ── Container ── */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+@media (max-width: 768px) {
+  .container { padding: 0 16px; }
+}
+
+/* ════════════════════════════════════════════════
+   BADGES
+   ════════════════════════════════════════════════ */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  font-family: var(--font-mono);
+}
+
+.badge-accent {
+  background: var(--accent-light);
+  color: var(--accent);
+  border: 1px solid rgba(0,122,204,0.4);
+}
+.badge-blue {
+  background: var(--blue-light);
+  color: var(--blue);
+  border: 1px solid rgba(77,182,247,0.3);
+}
+.badge-orange {
+  background: var(--orange-light);
+  color: var(--orange);
+  border: 1px solid rgba(253,158,90,0.25);
+}
+.badge-purple {
+  background: var(--purple-light);
+  color: var(--purple);
+  border: 1px solid rgba(197,134,192,0.25);
+}
+.badge-green {
+  background: var(--green-light);
+  color: var(--green);
+  border: 1px solid rgba(78,201,176,0.25);
+}
+
+/* ════════════════════════════════════════════════
+   BUTTONS
+   ════════════════════════════════════════════════ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 16px;
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.12s ease;
+  border: 1px solid transparent;
+  outline: none;
+  text-decoration: none;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.btn-primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+.btn-primary:active { background: var(--accent-dark); }
+.btn-primary:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.btn-outline {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--border);
+}
+.btn-outline:hover { background: var(--bg-hover); border-color: var(--border-mid); color: var(--text-bright); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-muted);
+  border: none;
+  padding: 5px 10px;
+}
+.btn-ghost:hover { color: var(--text); background: var(--bg-hover); }
+
+/* ════════════════════════════════════════════════
+   CARDS
+   ════════════════════════════════════════════════ */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ════════════════════════════════════════════════
+   SECTION LABELS
+   ════════════════════════════════════════════════ */
+.section-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  font-family: var(--font-sans);
+}
+
+/* ════════════════════════════════════════════════
+   ANIMATIONS
+   ════════════════════════════════════════════════ */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+.fade-in { animation: fadeIn 0.3s ease forwards; }
+.spin    { animation: spin 0.9s linear infinite; display: inline-block; }
